@@ -27,11 +27,19 @@ Tijwaal may use:
 ## Contact Us
 If you have any questions, contact us at:
 
-Account Deletion
+## Account Deletion
 
 Users can request account deletion by contacting:
+
 tijwaal.contact@gmail.com
 
-When an account is deleted, associated personal data such as profile information and reservations will also be removed from our systems within a reasonable period.
+When an account is deleted, associated personal data such as:
+- profile information
+- reservations
+- favorites
+- account details
 
+will also be removed from our systems within a reasonable period.
+
+Some non-personal technical logs may be temporarily retained for security and legal purposes.
 tijwaal.contact@gmail.com
